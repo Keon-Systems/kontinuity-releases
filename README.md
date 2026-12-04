@@ -1,11 +1,9 @@
 # Kontinuity Deck releases
 
-[Download Kontinuity Deck for Windows](https://kontinuity.net/download/windows/) or get the same installer and checksum from the [latest release](https://github.com/Keon-Systems/kontinuity-releases/releases/latest).
+[Download Kontinuity Deck](https://kontinuity.net/download/) for Windows x64, Apple silicon macOS, or Ubuntu Linux amd64. The [latest release](https://github.com/Keon-Systems/kontinuity-releases/releases/latest) contains the same installers.
 
-Each Windows release includes an x64 MSI and a `SHA256SUMS` file. For version 0.1.1, run this command in PowerShell and compare the result with the checksum for the MSI.
+Choose the MSI on Windows, the DMG on macOS, or the DEB on Ubuntu. Compare the downloaded file's SHA-256 with its entry in `SHA256SUMS-all.txt`. On Windows, `SHA256SUMS` also lists the x64 MSI.
 
-```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\KontinuityDeck-0.1.1-x64.msi" -Algorithm SHA256).Hash
-```
+In PowerShell, run `Get-FileHash -Algorithm SHA256 <file>`. On macOS, use `shasum -a 256 <file>`. On Linux, use `sha256sum <file>`.
 
-Version 0.1.1 is unsigned. Windows may display an unknown publisher prompt during installation.
+Version 0.1.2 includes the Control workspace setup briefing. The Windows installer is unsigned and the Mac app is not notarized.
