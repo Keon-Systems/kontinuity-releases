@@ -1,14 +1,11 @@
-# Kontinuity releases
+# Kontinuity Deck releases
 
-Public downloads for Kontinuity Deck. Source code lives elsewhere; this repository only hosts release files and their checksums.
+[Download Kontinuity Deck for Windows](https://kontinuity.net/download/windows/) or get the same installer and checksum from the [latest release](https://github.com/Keon-Systems/kontinuity-releases/releases/latest).
 
-- **Windows:** download `KontinuityDeck-<version>-x64-setup.exe` from the [latest release](https://github.com/Keon-Systems/kontinuity-releases/releases/latest).
-- **Instructions:** https://kontinuity.net/download/windows/
-
-Each release lists `SHA256SUMS`. Check your download in PowerShell:
+Each Windows release includes an x64 MSI and a `SHA256SUMS` file. For version 0.1.1, run this command in PowerShell and compare the result with the checksum for the MSI.
 
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\KontinuityDeck-0.1.0-x64-setup.exe" -Algorithm SHA256).Hash
+(Get-FileHash "$env:USERPROFILE\Downloads\KontinuityDeck-0.1.1-x64.msi" -Algorithm SHA256).Hash
 ```
 
-The installers are not code-signed yet, so Windows SmartScreen shows "Windows protected your PC". Click **More info**, then **Run anyway**.
+Version 0.1.1 is unsigned. Windows may display an unknown publisher prompt during installation.
