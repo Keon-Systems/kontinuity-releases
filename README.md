@@ -6,4 +6,4 @@ Choose the MSI on Windows, the DMG on macOS, or the DEB on Ubuntu. Compare the d
 
 In PowerShell, run `Get-FileHash -Algorithm SHA256 <file>`. On macOS, use `shasum -a 256 <file>`. On Linux, use `sha256sum <file>`.
 
-Version 0.1.2 includes the Control workspace setup briefing. The Windows installer is unsigned and the Mac app is not notarized.
+Version 0.1.3 includes the native worktree lock dependency for Lumber Jack. The Deck can preview recovery for an idle worktree and hold it when another process is using it. The Windows installer is unsigned and the Mac app is not notarized.
